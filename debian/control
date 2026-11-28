@@ -35,6 +35,18 @@ Description: Wayland utility functions library for Xfce4
  an abstraction library that attempts to present windowing concepts (screens,
  toplevel windows, workspaces, etc.) in a windowing-system-independent manner.
 
+Package: libxfce4windowingui-0-0
+Section: libs
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends}
+Depends: ${misc:Depends}, ${shlibs:Depends}, libxfce4windowing-common
+Breaks: libxfce4windowing-0-0 (<< 4.20.7-1menta1~)
+Replaces: libxfce4windowing-0-0 (<< 4.20.7-1menta1~)
+Description: Widget library for Xfce4 windowing concepts
+ GTK widgets built on libxfce4windowing, the windowing-system-independent
+ abstraction of screens, toplevel windows and workspaces.
+
 Package: libxfce4windowing-0-dev
 Architecture: any
 Multi-Arch: same
@@ -46,6 +58,7 @@ Depends: ${misc:Depends},
          libgtk-3-dev,
          libwayland-dev [linux-any],
          libxfce4windowing-0-0 (= ${binary:Version}),
+         libxfce4windowingui-0-0 (= ${binary:Version}),
 Provides: ${gir:Provides}
 Description: Development files for libxfce4windowing
  This package contains the headers for libxfce4windowing. If you intend to code

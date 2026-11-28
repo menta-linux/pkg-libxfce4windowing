@@ -132,13 +132,3 @@ libxfce4windowing-0.so.0 libxfce4windowing-0-0 #MINVER#
  xfw_workspace_manager_list_workspaces@Base 4.19.3
  xfw_workspace_remove@Base 0.19.0
  xfw_workspace_state_get_type@Base 0.19.0
-libxfce4windowingui-0.so.0 libxfce4windowing-0-0 #MINVER#
-* Build-Depends-Package: libxfce4windowing-0-dev
- libxfce4windowingui_check_version@Base 4.19.0
- libxfce4windowingui_major_version@Base 4.19.0
- libxfce4windowingui_micro_version@Base 4.19.0
- libxfce4windowingui_minor_version@Base 4.19.0
- xfw_window_action_menu_get_type@Base 0.19.0
- xfw_window_action_menu_new@Base 0.19.0
- xfw_window_list_menu_get_type@Base 4.19.9
- xfw_window_list_menu_new@Base 4.19.9
