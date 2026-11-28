@@ -41,8 +41,8 @@ Architecture: any
 Multi-Arch: same
 Pre-Depends: ${misc:Pre-Depends}
 Depends: ${misc:Depends}, ${shlibs:Depends}, libxfce4windowing-common
-Breaks: libxfce4windowing-0-0 (<< 4.20.7-1menta1~)
-Replaces: libxfce4windowing-0-0 (<< 4.20.7-1menta1~)
+Breaks: libxfce4windowing-0-0 (<< 4.20.7-1menta2~)
+Replaces: libxfce4windowing-0-0 (<< 4.20.7-1menta2~)
 Description: Widget library for Xfce4 windowing concepts
  GTK widgets built on libxfce4windowing, the windowing-system-independent
  abstraction of screens, toplevel windows and workspaces.

@@ -1,3 +1,11 @@
+libxfce4windowing (4.20.7-1menta2) unstable; urgency=medium
+
+  * Ship libxfce4windowingui in its own runtime package
+    (libxfce4windowingui-0-0), named after its SONAME; libxfce4windowing-0-0
+    keeps libxfce4windowing-0.so.0 only.
+
+ -- Menta Linux <packages@menta-linux.invalid>  Sat, 28 Nov 2026 23:10:00 +0000
+
 libxfce4windowing (4.20.7-1menta1) unstable; urgency=medium
 
   * Menta build: Wayland and X11 support explicitly required (configure
