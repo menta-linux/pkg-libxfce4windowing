@@ -1,2 +1,3 @@
 schema_version = 1
 release_policy = "releases"
+targets = ["trixie", "sid"]   # Ubuntu 26.04 already ships a new enough version
